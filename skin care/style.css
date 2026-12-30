@@ -1,0 +1,428 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+:root {
+  --color-Primary-blue: #eef5f8;
+  --font-lato: "Lato", sans-serif;
+  --font-marcellus: "Marcellus", serif;
+  --color-secondary-blue: #25b8af;
+  --color-text: #5c5c5c;
+  --color-button: #519dbc;
+  --color-accent: #fee4e4;
+  --font-weight-regular: 400px;
+  --color-white: #ffffff;
+  --color-text-black: #1a1a1a;
+  --color-text-gray: #adadad;
+}
+
+@media (min-width: 375px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+  }
+}
+
+#achievement {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-image: url(/public/images/achievement-image.png);
+  background-repeat: no-repeat;
+  object-fit: cover;
+  align-items: center;
+  justify-content: center;
+  padding-block: 20px;
+}
+
+#achievement .items {
+  width: 375px;
+  display: grid;
+  grid-template-columns: repeat(1, auto);
+  grid-template-rows: repeat(4, auto);
+  align-items: center;
+  gap: 120px;
+}
+
+.items .item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.item h2 {
+  font-family: var(--font-lato);
+  font-weight: var(--font-weight-regular);
+  font-size: 48px;
+  line-height: 136%;
+  text-align: center;
+  color: var(--color-white);
+}
+
+.item h2 span {
+  font-family: var(--font-lato);
+  font-size: 84px;
+  font-weight: var(--font-weight-regular);
+  line-height: 130%;
+  color: var(--color-white);
+}
+
+.item h5 {
+  font-family: var(--font-marcellus);
+  font-size: 24px;
+  font-weight: var(--font-weight-regular);
+  line-height: 120%;
+  color: var(--color-white);
+}
+
+#doctors {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 32px;
+  gap: 60px;
+}
+
+#doctors .title {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#doctors .items {
+  display: grid;
+  grid-template-columns: repeat(1, auto);
+  gap: 60px;
+}
+
+.title h5 {
+  font-family: var(--font-lato);
+  font-size: 15px;
+  font-weight: var(--font-weight-regular);
+  text-align: center;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: var(--color-secondary-blue);
+}
+
+.title h4 {
+  font-family: var(--font-marcellus);
+  font-size: 30px;
+  font-weight: var(--font-weight-regular);
+  text-align: center;
+  line-height: 120%;
+  letter-spacing: -1%;
+  text-transform: capitalize;
+  color: var(--text-color-black);
+}
+
+#doctors .item {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.item .item-image {
+  border: 5px solid var(--color-accent);
+}
+
+.item .item-image-blue {
+  border: 5px solid var(--color-button);
+}
+
+.item .item-description {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: center;
+}
+
+.item-description h5 {
+  font-family: var(--font-lato);
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+  text-align: center;
+  font-size: 16px;
+  text-transform: uppercase;
+  color: var(--color-text-gray);
+}
+
+.item-description h5 {
+  font-family: var(--font-marcellus);
+  font-weight: var(--font-weight-regular);
+  line-height: 120%;
+  text-align: center;
+  font-size: 24px;
+  text-transform: capitalize;
+  color: var(--color-text-black);
+}
+
+#video-promotion {
+  display: flex;
+  flex-direction: column;
+}
+
+.video {
+  background-image: url(/public/images/Image\ \(3\).png);
+  width: 375px;
+  height: 417px;
+  object-fit: contain;
+  background-position: center;
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+.video img {
+  width: 75px;
+  height: 72px;
+}
+
+.bookingform {
+  background-image: url(/public/images/Background.png);
+  width: 375px;
+  height: 590px;
+  object-fit: contain;
+  background-position: center;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  display: flex;
+}
+
+.bookingform .forms {
+  width: 325px;
+  gap: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bookingform .content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  text-align: center;
+}
+
+.bookingform a {
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  font-family: var(--font-marcellus);
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 3%;
+  font-weight: var(--font-weight-regular);
+  cursor: pointer;
+  padding-inline: 1px;
+  display: flex;
+  gap: 4px;
+  width: 152px;
+  height: 29px;
+}
+
+.content h4 {
+  font-family: var(--font-marcellus);
+  font-weight: var(--font-weight-regular);
+  font-size: 40px;
+  line-height: 120%;
+  letter-spacing: -1%;
+  text-transform: capitalize;
+  color: var(--color-white);
+}
+
+.content .form {
+  display: grid;
+  gap: 12px;
+  grid-template-rows: repeat(4, 40px);
+  grid-template-columns: repeat(1);
+}
+
+.form input {
+  padding: 10px;
+  background-color: #1a1a1a3f;
+  border: none;
+  outline: none;
+  border-bottom: 2px solid var(--color-white);
+}
+
+.form input::placeholder {
+  font-family: var(--font-lato);
+  font-weight: 300px;
+  font-size: 16px;
+  color: var(--color-white);
+  line-height: 140%;
+}
+
+.form select {
+  padding: 10px;
+  background-color: #1a1a1a3f;
+  border: none;
+  outline: none;
+  border-bottom: 2px solid var(--color-white);
+}
+
+.form option {
+  font-family: var(--font-lato);
+  font-weight: 300px;
+  font-size: 16px;
+  color: var(--color-white);
+  line-height: 140%;
+}
+
+@media (min-width: 768px) {
+  body {
+    gap: 100px;
+  }
+
+  #achievement {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-image: url(/public/images/tablet-achievement-image.png);
+  }
+
+  #achievement .items {
+    width: 532px;
+    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(2, auto);
+  }
+
+  .title h5 {
+    font-size: 20px;
+  }
+
+  .title h4 {
+    font-size: 54px;
+  }
+
+  #video-promotion {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .video {
+    background-image: url(/public/images/Image\ \(3\).png);
+    width: 768px;
+    height: 949px;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-position: center;
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .video img {
+    width: 75px;
+    height: 72px;
+  }
+
+  .bookingform {
+    background-image: url(/public/images/Background.png);
+    width: 768px;
+    height: 590px;
+    object-fit: contain;
+    background-position: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    display: flex;
+  }
+
+  .bookingform .forms {
+    width: 325px;
+    gap: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .bookingform .content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .bookingform a {
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    font-family: var(--font-marcellus);
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    font-weight: var(--font-weight-regular);
+    cursor: pointer;
+    padding-inline: 1px;
+    display: flex;
+    gap: 4px;
+    width: 152px;
+    height: 29px;
+  }
+
+  .content h4 {
+    font-family: var(--font-marcellus);
+    font-weight: var(--font-weight-regular);
+    font-size: 40px;
+    line-height: 120%;
+    letter-spacing: -1%;
+    text-transform: capitalize;
+    color: var(--color-white);
+  }
+
+  .content .form {
+    display: grid;
+    gap: 12px;
+    grid-template-rows: repeat(4, 40px);
+    grid-template-columns: repeat(1);
+  }
+
+  .form input {
+    padding: 10px;
+    background-color: #1a1a1a3f;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid var(--color-white);
+  }
+
+  .form input::placeholder {
+    font-family: var(--font-lato);
+    font-weight: 300px;
+    font-size: 16px;
+    color: var(--color-white);
+    line-height: 140%;
+  }
+
+  .form select {
+    padding: 10px;
+    background-color: #1a1a1a3f;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid var(--color-white);
+  }
+
+  .form option {
+    font-family: var(--font-lato);
+    font-weight: 300px;
+    font-size: 16px;
+    color: var(--color-white);
+    line-height: 140%;
+  }
+}

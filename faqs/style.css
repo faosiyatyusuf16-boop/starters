@@ -14,7 +14,7 @@ body {
 .top-image {
   width: 100%;
   height: 320px;
-  background-image: url(/background-pattern-desktop.svg);
+  background-image: url(/faqs/public/background-pattern-desktop.svg);
 }
 
 .card {
@@ -120,7 +120,7 @@ h3 {
 
   .top-image {
     height: 230px;
-    background-color: #301534;
+    background-image: url(/faqs/public/background-pattern-mobile.svg);
   }
 
   .card {
@@ -150,7 +150,7 @@ h3 {
 
 @media (max-width: 375px) {
   .top-image{
-    background-image: url(/background-pattern-mobile.svg);
+    background-image: url(/faqs/public/background-pattern-mobile.svg);
   }
 
   .card {
