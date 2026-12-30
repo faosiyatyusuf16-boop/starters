@@ -417,3 +417,96 @@ nav a:hover {
   color: #ffffff;
   font-size: 1.2rem;
 }
+
+#my-project {
+  display: flex;
+  flex-direction: column;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.project {
+  background-color: #1f1f3d;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 1px solid rgba(252, 220, 162, 0.1);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.website-image {
+  border-radius: 8px;
+  overflow: hidden;
+  height: 180px;
+}
+
+.website-image img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.website-description {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tech-tags span {
+  background-color: #15152b;
+  color: orange;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 165, 0, 0.25);
+}
+
+.website-description h3 {
+  font-size: 1.25rem;
+  color: orange;
+}
+
+.website-description p {
+  color: #fcdca2;
+  font-size: 0.95rem;
+  flex: 1;
+}
+
+.project-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
+
+.project-links a {
+  color: orange;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.project-links a:hover {
+  color: #fcdca2;
+}
+
+.project:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  border-color: rgba(255, 165, 0, 0.4);
+}
