@@ -26,20 +26,41 @@
       <aside>
         <ul>
           <li><a href="#hero">Home</a></li>
-          <li><a href="#service">Service</a></li>
+          <li><a href="#about-me">About Me</a></li>
+          <li><a href="#services">Service</a></li>
+          <li><a href="#my-skills">skill</a></li>
           <li><a href="#contact-me">Contact</a></li>
-          <li><a href="#skill">skill</a></li>
         </ul>
       </aside>
       <!-- navbar for desktop -->
       <nav>
         <ul>
           <li><a href="#hero">Home</a></li>
-          <li><a href="#service">Service</a></li>
+          <li><a href="#about-me">About Me</a></li>
+          <li><a href="#services">Service</a></li>
+          <li><a href="#my-skills">skill</a></li>
           <li><a href="#contact-me">Contact</a></li>
-          <li><a href="#skill">skill</a></li>
         </ul>
       </nav>
+
+      <div class="menu">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="32"
+          height="32"
+          viewBox="0 0 24 24"
+        >
+          <path d="M0 0h24v24H0z" fill="none" />
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.5"
+            d="M2.72 5.19h18.56M2.72 11.94h18.56M2.72 18.81h18.56"
+          />
+        </svg>
+      </div>
     </header>
     <section id="hero">
       <div class="hero-description">
@@ -433,5 +454,49 @@
         </article>
       </div>
     </section>
+
+    <section id="contact-me">
+      <h2>Contact <span>Me</span></h2>
+      <p class="section-subtitle">
+        Have a project in mind or want to collaborate? Send a message below.
+      </p>
+
+      <form class="inputs">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea
+          name="message"
+          id="message"
+          rows="4"
+          placeholder="Tell me about your project..."
+          required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <div class="footer-links">
+        <a
+          href="https://wa.me/2348137668622"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          📞 +234-813-766-8622
+        </a>
+        <a
+          href="https://mail.google.com/mail/?view=cm&to=faosiyatyusuf16@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          ✉ faosiyatyusuf16@gmail.com
+        </a>
+      </div>
+      <p class="copyright">
+        © 2027 Yusuf Faosiyat (Rohybhe). All rights reserved.
+      </p>
+    </footer>
+    <script src="/script.js"></script>
   </body>
 </html>
