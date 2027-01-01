@@ -651,6 +651,92 @@ footer a:hover {
 }
 
 @media (max-width: 768px) {
+  #hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .hero-description {
+    width: 100%;
+    align-items: center;
+  }
+
+  .role-badge {
+    align-self: center;
+  }
+
+  .hero-description h1 {
+    font-size: var(--text-hero-sm);
+  }
+
+  .hero-btns {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: var(--size-avatar-lg);
+    height: var(--size-avatar-lg);
+  }
+
+  #about-me {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-11) var(--space-6);
+  }
+
+  .about-me-image {
+    width: 230px;
+    height: 230px;
+  }
+
+  .about-me-des {
+    align-items: center;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  #about-me .btn-primary {
+    align-self: center;
+  }
+
+  .service-card {
+    padding: var(--space-6);
+  }
+
+  .skils {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .skill-bars {
+    width: 100%;
+  }
+
+  .tools-grid {
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    padding-top: var(--space-8);
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: var(--space-5);
+  }
+}
+
+@media (max-width: 425px) {
   header {
     padding: var(--space-6) var(--space-8);
   }
@@ -710,87 +796,8 @@ footer a:hover {
     color: var(--color-accent);
   }
 
-  #hero {
-    flex-direction: column-reverse;
-    text-align: center;
-    padding: var(--space-8) var(--space-6);
-  }
-
-  .hero-description {
-    width: 100%;
-    align-items: center;
-  }
-
-  .role-badge {
-    align-self: center;
-  }
-
-  .hero-description h1 {
-    font-size: var(--text-hero-sm);
-  }
-
-  .hero-btns {
-    justify-content: center;
-  }
-
   .hero-image {
     width: var(--size-avatar-sm);
     height: var(--size-avatar-sm);
-  }
-
-  #about-me {
-    flex-direction: column;
-    text-align: center;
-    padding: var(--space-11) var(--space-6);
-  }
-
-  .about-me-image {
-    width: 230px;
-    height: 230px;
-  }
-
-  .about-me-des {
-    align-items: center;
-  }
-
-  .about-highlights {
-    grid-template-columns: 1fr;
-  }
-
-  #about-me .btn-primary {
-    align-self: center;
-  }
-
-  .service-card {
-    padding: var(--space-6);
-  }
-
-  .skils {
-    grid-template-columns: 1fr;
-  }
-
-  .expertise-box {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .skill-bars {
-    width: 100%;
-  }
-
-  .tools-grid {
-    width: 100%;
-    grid-template-columns: repeat(3, 1fr);
-    padding-top: var(--space-8);
-    border-top: 1px solid var(--color-border-subtle);
-  }
-
-  .projects {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-links {
-    flex-direction: column;
-    gap: var(--space-5);
   }
 }
